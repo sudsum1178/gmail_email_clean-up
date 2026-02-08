@@ -1,0 +1,18 @@
+{
+  "name": "gmail-auto-manager",
+  "version": "1.0.0",
+  "description": "Automatically tag important emails and archive/delete marketing and spam emails",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "setup": "node src/setup.js"
+  },
+  "keywords": ["gmail", "automation", "email", "management"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^128.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
